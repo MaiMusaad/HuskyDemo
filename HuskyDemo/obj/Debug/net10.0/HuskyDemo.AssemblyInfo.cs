@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HuskyDemo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7138193e00f9843cd3815a3e256d8a95436c7e7f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+64d8eef5a6306f9512fcbea3c2e0d4897fe1bbdb")]
 [assembly: System.Reflection.AssemblyProductAttribute("HuskyDemo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HuskyDemo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
